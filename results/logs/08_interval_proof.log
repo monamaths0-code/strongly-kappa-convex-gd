@@ -1,0 +1,11 @@
+proving omega = 0.5  varsigma = 0.15
+  processed 45,056  proved 16,969  pending 56,174  1s
+  processed 101,230  proved 30,557  pending 85,172  2s
+  processed 186,402  proved 60,614  pending 110,230  4s
+{'omega': 0.5, 'varsigma': 0.15, 'boxes_proved': 1382149, 'boxes_processed': 2719242, 'smallest_lower_bound': 3.663667342834742e-06, 'seconds': 64.1750226020813}
+proving omega = 0.75  varsigma = 0.32
+  processed 45,056  proved 17,129  pending 55,854  1s
+  processed 100,910  proved 33,049  pending 79,868  2s
+  processed 180,778  proved 61,960  pending 101,914  3s
+{'omega': 0.75, 'varsigma': 0.32, 'boxes_proved': 1040877, 'boxes_processed': 2036698, 'smallest_lower_bound': 4.253037362111911e-05, 'seconds': 47.330018758773804}
+PROVED: every box has a positive lower bound.

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skgd"
+version = "1.0.0"
+description = "Code for 'Fractional Hermite-Hadamard Inequalities and Gradient Descent beyond Convexity with Machine Learning'"
+authors = [{name = "Mamoona Siddiq"}, {name = "Rana Safdar Ali"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7", "mpmath>=1.3"]
+license = {text = "MIT"}
+
+[tool.setuptools]
+packages = ["skgd"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

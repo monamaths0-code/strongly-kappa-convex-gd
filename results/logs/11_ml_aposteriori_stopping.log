@@ -1,0 +1,106 @@
+[
+ {
+  "name": "mittag_leffler_exact",
+  "Psistar": 4.945364238402009e-12,
+  "Lambda": 1.042652088270162,
+  "varsigma": 0.021406424110076126,
+  "w0.0": {
+   "C_over_gap_min": 1.1228164447000892,
+   "C_over_gap_max": 17.423908471305747,
+   "C_final": 0.0,
+   "Crun_final": -2.743751629489857e-23,
+   "gap_final": -3.702925710881913e-24,
+   "C_floor": 0.0
+  },
+  "w0.25": {
+   "C_over_gap_min": 1.3026712192251801,
+   "C_over_gap_max": 20.0986340141413,
+   "C_final": 1.978145695359322e-12,
+   "Crun_final": 1.978145695343059e-12,
+   "gap_final": -3.702925710881913e-24,
+   "C_floor": 1.9781456953608035e-12
+  },
+  "w0.5": {
+   "C_over_gap_min": 1.41945903183601,
+   "C_over_gap_max": 32.74917906043544,
+   "C_final": 3.296909492265538e-12,
+   "Crun_final": 3.2969094922567127e-12,
+   "gap_final": -3.702925710881913e-24,
+   "C_floor": 3.296909492268006e-12
+  },
+  "stopping_w0": [
+   {
+    "tol": 0.001,
+    "true": 9,
+    "aposteriori": 13,
+    "apriori": 166
+   },
+   {
+    "tol": 1e-06,
+    "true": 64,
+    "aposteriori": 66,
+    "apriori": 330
+   },
+   {
+    "tol": 1e-09,
+    "true": 137,
+    "aposteriori": 138,
+    "apriori": 495
+   }
+  ],
+  "rho0": 0.95893851007273
+ },
+ {
+  "name": "mittag_leffler_noisy",
+  "Psistar": 0.0004184783438245187,
+  "Lambda": 1.0436520882701619,
+  "varsigma": 0.0005,
+  "w0.0": {
+   "C_over_gap_min": 5.06070577657683,
+   "C_over_gap_max": 55.94794349032504,
+   "C_final": 0.0,
+   "Crun_final": -1.0842021724855044e-19,
+   "gap_final": 1.0842021724855044e-19,
+   "C_floor": 0.0
+  },
+  "w0.25": {
+   "C_over_gap_min": 5.481663343760168,
+   "C_over_gap_max": 1580940615.853898,
+   "C_final": 0.0001673913375298075,
+   "Crun_final": 0.00016739133752980746,
+   "gap_final": 1.0842021724855044e-19,
+   "C_floor": 0.00016739133752980746
+  },
+  "w0.5": {
+   "C_over_gap_min": 5.628177648167217,
+   "C_over_gap_max": 2634900998.225312,
+   "C_final": 0.0002789855625496792,
+   "Crun_final": 0.0002789855625496792,
+   "gap_final": 1.0842021724855044e-19,
+   "C_floor": 0.00027898556254967913
+  },
+  "stopping_w0": [
+   {
+    "tol": 0.001,
+    "true": 32,
+    "aposteriori": 139,
+    "apriori": 5539
+   },
+   {
+    "tol": 1e-06,
+    "true": 513,
+    "aposteriori": 566,
+    "apriori": 12745
+   },
+   {
+    "tol": 1e-09,
+    "true": 603,
+    "aposteriori": 647,
+    "apriori": 19951
+   }
+  ],
+  "rho0": 0.9990418262836445
+ }
+]
+saved figure: results/figures/figure9_aposteriori_bound.pdf
+figure written

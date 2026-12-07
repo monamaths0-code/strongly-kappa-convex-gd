@@ -1,0 +1,46 @@
+{
+ "c": 0.5,
+ "Lambda": 5.16227766016838,
+ "radial_second_derivative_range": [
+  -1.1622776599641478,
+  5.162277659964148
+ ],
+ "tangential_eigen_range": [
+  0.5857864376269051,
+  3.414213562373095
+ ],
+ "no_other_stationary_point": true,
+ "membership_checks": 40000000,
+ "membership_min_slack_over_t(1-t)d2": {
+  "0.5,0.15": 0.01430777826747034,
+  "0.75,0.32": 0.024161864848467
+ },
+ "largest_admissible_varsigma": {
+  "0.5": 0.16430777826747042,
+  "0.75": 0.34416186484846695
+ },
+ "convexity_defect_max_over_t(1-t)d2": 0.5800181979958943,
+ "radial_derivative_drop_over_r": [
+  1.0754205880612475,
+  1.0754449508069872
+ ],
+ "rho": {
+  "0.5,0.15": 0.9709430584957905,
+  "0.75,0.32": 0.9690059290621765
+ },
+ "gd_checks": {
+  "thm36": 4010,
+  "thm34": 4010,
+  "cert": 4010
+ },
+ "gd_violations": {
+  "thm36": 0,
+  "thm34": 0,
+  "cert": 0
+ },
+ "hh_checks": [
+  900,
+  0
+ ],
+ "total_checks": 40012930
+}

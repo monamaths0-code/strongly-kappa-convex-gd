@@ -1,0 +1,19 @@
+Theta/Upsilon formulas: OK
+Example 1: eig(Q)=[1. 6.], varsigma=0.5, Lambda=6.0
+Psi*=1.0 omega=0: def max(lhs-rhs)=-4.04e-10  lemma worst=-6.67e-08  Thm1 min slack=2.92e-06
+Psi*=1.0 omega=0.25: def max(lhs-rhs)=-1.68e-04  lemma worst=-8.79e-01  Thm1 min slack=1.02e+00
+Psi*=1.0 omega=0.5: def max(lhs-rhs)=-4.83e-04  lemma worst=-2.01e+00  Thm1 min slack=2.00e+00
+Psi*=0.0 omega=0: def max(lhs-rhs)=-4.88e-09  lemma worst=-6.44e-07  Thm1 min slack=1.25e-05
+Psi*=0.0 omega=0.25: def max(lhs-rhs)=-4.24e-04  lemma worst=-2.90e-01  Thm1 min slack=1.76e-04
+Psi*=0.0 omega=0.5: def max(lhs-rhs)=-1.15e-03  lemma worst=-2.79e-01  Thm1 min slack=2.95e-03
+2*varsigma*Upsilon <= Lambda : OK
+Theorem 3.6 holds for Psi*=1.0; e0=62.5000
+Theorem 3.6 holds for Psi*=0.0; e0=62.5000
+K_nu closed form: OK
+Sharpness check (xi^2, nu=1): left=0.333333333333 mid=0.333333333333 right=0.333333333333
+   nu=0.5: left=0.366666666667 mid=0.366666666667 right=0.366666666667
+   nu=2.0: left=0.333333333333 mid=0.333333333333 right=0.333333333333
+Theorem 3.9 holds on all tested GD steps
+saved figure: results/figures/figure1_example1_gd_bounds.pdf
+saved figure: results/figures/figure2_example1_fractional_hh.pdf
+figures written

@@ -1,0 +1,18 @@
+[
+ {
+  "omega": 0.5,
+  "varsigma": 0.15,
+  "boxes_proved": 1382149,
+  "boxes_processed": 2719242,
+  "smallest_lower_bound": 3.663667342834742e-06,
+  "seconds": 64.1750226020813
+ },
+ {
+  "omega": 0.75,
+  "varsigma": 0.32,
+  "boxes_proved": 1040877,
+  "boxes_processed": 2036698,
+  "smallest_lower_bound": 4.253037362111911e-05,
+  "seconds": 47.330018758773804
+ }
+]
