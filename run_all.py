@@ -14,6 +14,8 @@ SCRIPTS = sorted((ROOT / "experiments").glob("[0-9][0-9]_*.py"))
 LONG = {"06_nonconvex_every_scale.py", "08_interval_proof.py"}
 
 def main():
+    if not SCRIPTS:
+        sys.exit("no scripts found: the folder experiments/ is missing")
     quick = "--quick" in sys.argv
     t_all = time.time()
     for p in SCRIPTS:
